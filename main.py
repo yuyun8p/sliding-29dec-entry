@@ -111,8 +111,9 @@ def solve(board):
 
 
 def main():
-    nums = [int(x) for x in sys.stdin.read().split()]
+    nums = [int(x) for x in sys.stdin.read().replace(",", " ").split()]
     if len(nums) < 16:
+        print(0)
         return
     print(solve(tuple(nums[:16])))
 
